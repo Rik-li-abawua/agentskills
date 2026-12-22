@@ -1,0 +1,6 @@
+{
+  "name": "Agent Skills",
+  "description": "Open format reference, specification, client showcase, and skills-ref validator studio for Agent Skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

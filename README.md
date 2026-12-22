@@ -1,22 +1,26 @@
-# Agent Skills
+# Agent Skills (Android)
 
-[Agent Skills](https://agentskills.io) are a simple, open format for giving agents new capabilities and expertise.
+An Android application (Kotlin + Jetpack Compose + Material Design 3) for exploring, validating, and authoring [Agent Skills](https://agentskills.io).
 
-Skills are folders of instructions, scripts, and resources that agents can discover and use to perform better at specific tasks. Write once, use everywhere.
+## Features
 
-## Getting Started
+- **Explore & Guides**: Interactive 3-stage Progressive Disclosure explorer (`Discovery`, `Activation`, `Execution`), skill folder anatomy (`SKILL.md`, `scripts/`, `references/`, `assets/`), and full native reader for all 6 documentation guides (*Quickstart*, *Best Practices*, *Optimizing Descriptions*, *Evaluating Skills*, *Using Scripts*, *Adding Skills Support*).
+- **Format Specification**: Complete interactive schema reference for `SKILL.md` YAML frontmatter fields (`name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools`), valid/invalid examples, and directory conventions.
+- **Skills Lab (`skills-ref`)**: Native Kotlin port of the `skills-ref` reference engine featuring:
+  - `validate`: Live `SKILL.md` frontmatter and body editor with Unicode NFKC normalization, i18n lowercase checks, hyphen rules, directory matching, and one-tap fixes.
+  - `read-properties`: Parsed `SkillProperties` inspector and formatted JSON output.
+  - `to-prompt`: Multi-skill `<available_skills>` XML prompt generator with XML escaping and progressive-disclosure token estimates.
+  - Local workspace persistence (`skills_workspace.json`), `.md` document import, and system sharing.
+- **Client Showcase**: Searchable, filterable directory of 37 AI coding agents and platforms supporting Agent Skills, with fair Shuffle and Alphabetical sorting.
 
-- **[Documentation](https://agentskills.io)** — Guides and tutorials
-- **[Specification](https://agentskills.io/specification)** — Format details
-- **[Example Skills](https://github.com/anthropics/skills)** — See what's possible
-- **[Discord](https://discord.gg/MKPE9g8aUy)** — Join the discussion!
+## Tech Stack
 
-This repo contains the specification, documentation, and reference SDK. Also see a list of example skills [here](https://github.com/anthropics/skills).
-
-## About
-
-Agent Skills is an open format maintained by [Anthropic](https://anthropic.com) and open to contributions from the community.
+- **Language**: Kotlin
+- **UI**: Jetpack Compose with Material Design 3 (`Space Grotesk`, `Plus Jakarta Sans`, `JetBrains Mono`)
+- **Navigation**: Type-safe Navigation Compose (`@Serializable` routes) with adaptive `NavigationBar` / `NavigationRail`
+- **YAML & Serialization**: SnakeYAML (`SafeConstructor`) and `kotlinx.serialization`
+- **Testing**: JUnit 4 unit tests covering parser, validator, NFKC normalization, and XML prompt generation
 
 ## License
 
-Code in this repository is licensed under [Apache 2.0](LICENSE). Documentation is licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). See individual directories for details.
+Code in this repository is licensed under [Apache 2.0](LICENSE).

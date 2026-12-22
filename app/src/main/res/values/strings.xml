@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agent Skills</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_spec">Spec</string>
+    <string name="nav_lab">Skills Lab</string>
+    <string name="nav_clients">Clients</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied to clipboard</string>
+    <string name="action_share">Share</string>
+    <string name="action_open_link">Open link</string>
+    <string name="hero_banner_cd">Modular Agent Skills architecture illustration</string>
+    <string name="empty_workspace_cd">Empty skill workspace blueprint illustration</string>
+</resources>
